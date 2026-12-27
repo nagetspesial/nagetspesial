@@ -1,0 +1,2 @@
+python-telegram-bot[job-queue]>=22.0,<23
+MetaTrader5>=5.0.5000; platform_system == "Windows"
