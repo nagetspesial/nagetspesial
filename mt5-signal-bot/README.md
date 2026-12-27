@@ -37,7 +37,7 @@ You need Python 3.11+. The `MetaTrader5` package only exists for Windows, so for
 
 Orders on a real account are refused unless you set `ALLOW_REAL_ACCOUNT=yes`.
 
-To start it with Windows, add a Task Scheduler task "At log on" that runs `.venv\Scripts\python.exe -m hermes_bot` in this folder. MT5 needs a logged-in desktop session.
+On Windows, `start.bat` runs the bot and restarts it if it stops. To launch it at log-on, press Win+R, open `shell:startup`, and put a shortcut to `start.bat` there. MT5 needs a logged-in desktop session, so on a VPS **disconnect** from Remote Desktop instead of signing out.
 
 ## Commands
 
